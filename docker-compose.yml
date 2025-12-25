@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  # Trading Card Commerce API
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: trading-card-api
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Data Source=/app/data/tradingcards.db
+      - ElasticMQ__ServiceUrl=http://elasticmq:9324
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - elasticmq
+    networks:
+      - trading-card-network
+
+  # ElasticMQ - Message Queue Service
+  # ElasticMQ is an in-memory message queue system compatible with AWS SQS
+  # It's used for asynchronous message processing and domain events
+  elasticmq:
+    image: softwaremill/elasticmq-native:latest
+    container_name: elasticmq
+    ports:
+      - "9324:9324"
+      - "9325:9325"
+    networks:
+      - trading-card-network
+    volumes:
+      - ./elasticmq.conf:/opt/elasticmq.conf
+    command: ["-Dconfig.file=/opt/elasticmq.conf"]
+
+networks:
+  trading-card-network:
+    driver: bridge
+
+volumes:
+  data:
+    driver: local
+

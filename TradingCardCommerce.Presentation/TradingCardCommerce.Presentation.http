@@ -1,0 +1,6 @@
+@TradingCardCommerce.Presentation_HostAddress = http://localhost:5120
+
+GET {{TradingCardCommerce.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

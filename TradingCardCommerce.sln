@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradingCardCommerce.Domain", "TradingCardCommerce.Domain\TradingCardCommerce.Domain.csproj", "{8BB6E930-C340-4971-A7EE-83C1176E97AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradingCardCommerce.Application", "TradingCardCommerce.Application\TradingCardCommerce.Application.csproj", "{1E26E122-E3DF-4DB8-B620-2893FC227690}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradingCardCommerce.Infrastructure", "TradingCardCommerce.Infrastructure\TradingCardCommerce.Infrastructure.csproj", "{A2F64F2A-5E36-4049-AA09-589EB6625345}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradingCardCommerce.Presentation", "TradingCardCommerce.Presentation\TradingCardCommerce.Presentation.csproj", "{F059ED6E-7574-48B9-86ED-FB5D4087AC2A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradingCardCommerce.Tests", "TradingCardCommerce.Tests\TradingCardCommerce.Tests.csproj", "{B3F7C914-C797-4E04-B69D-01BBAD27996A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BB6E930-C340-4971-A7EE-83C1176E97AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BB6E930-C340-4971-A7EE-83C1176E97AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BB6E930-C340-4971-A7EE-83C1176E97AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BB6E930-C340-4971-A7EE-83C1176E97AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E26E122-E3DF-4DB8-B620-2893FC227690}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E26E122-E3DF-4DB8-B620-2893FC227690}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E26E122-E3DF-4DB8-B620-2893FC227690}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E26E122-E3DF-4DB8-B620-2893FC227690}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2F64F2A-5E36-4049-AA09-589EB6625345}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2F64F2A-5E36-4049-AA09-589EB6625345}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2F64F2A-5E36-4049-AA09-589EB6625345}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2F64F2A-5E36-4049-AA09-589EB6625345}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F059ED6E-7574-48B9-86ED-FB5D4087AC2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F059ED6E-7574-48B9-86ED-FB5D4087AC2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F059ED6E-7574-48B9-86ED-FB5D4087AC2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F059ED6E-7574-48B9-86ED-FB5D4087AC2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3F7C914-C797-4E04-B69D-01BBAD27996A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3F7C914-C797-4E04-B69D-01BBAD27996A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3F7C914-C797-4E04-B69D-01BBAD27996A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3F7C914-C797-4E04-B69D-01BBAD27996A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
